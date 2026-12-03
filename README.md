@@ -1,4 +1,14 @@
-# KLSE Poke Dashboard
+# KLSE Poke Dashboard (retired)
+
+> **Retired on 3 Dec 2026.** The image-based screensaver dashboard (`screensaver.png`
+> and the static pages below) is no longer updated. KenLee's Boox Poke 5 now uses the
+> **HTTPS Poke Dashboard web page** at **https://poke-dashboard.spothao.workers.dev/**,
+> served by a Cloudflare Worker from the private MoneyLens repo behind a weekly login
+> code. The `Generate screensaver` workflow (`.github/workflows/pages.yml`) has been
+> removed, and MoneyLens no longer pushes `screensaver.png` here. The files below are
+> kept for history only; nothing in this repo is live data any more.
+
+## What this repo used to be
 
 A static, high-contrast e-ink dashboard for a Boox Poke 5 (6-inch, 1072×1448). It is split into one-screen pages so nothing scrolls.
 
